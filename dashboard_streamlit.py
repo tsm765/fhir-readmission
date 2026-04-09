@@ -399,31 +399,19 @@ def render_roc_section(model, feature_names):
 
 # ── CLINICAL CONTEXT ──────────────────────────────────────────────────────────
 def render_clinical_context():
-    st.subheader("🇫🇮 Clinical Relevance — Finnish Wellbeing Counties")
+    st.subheader("🇫🇮 Clinical Relevance")
     st.markdown("""
-    Hospital readmissions within 30 days of discharge are a primary quality and cost indicator
-    tracked by Finnish wellbeing counties (*hyvinvointialueet*). Unnecessary readmissions strain
-    resources and often signal gaps in discharge planning or follow-up care — issues that the
-    2023 wellbeing county reform was designed to address through better care coordination.
+    Basically, hospital readmissions within 30 days are a huge (and expensive) headache for Finland. This usually happens when discharge planning doesn’t keep up, which is exactly what the 2023 county reforms (SOTE-uudistus) were supposed to fix.
 
-    This dashboard demonstrates an end-to-end FHIR-based readmission prediction pipeline
-    directly applicable to the infrastructure being built under Finland's EHDS (European Health
-    Data Space) commitments and the Aurora region pilot. Patient data in Kanta and cross-provider
-    FHIR APIs would flow through exactly this kind of pipeline — pulling Encounter, Patient, and
-    Condition resources, engineering clinical features, and surfacing risk scores to care
-    coordinators before a patient is discharged.
+This dashboard shows how we can actually use FHIR (the data standard Finland is adopting for EHDS) to solve this. It pulls real-time patient data, runs it through a prediction pipeline, and flags high-risk patients to doctors before they leave the hospital.
 
-    **A note on model performance:** This model is trained on synthetic data from the public HAPI
-    FHIR server, which has sparse and inconsistent encounter dates — a known limitation of public
-    demo servers. The XGBoost AUC of 0.996 reflects overfitting on a small dataset (165 rows,
-    small test split) and should not be interpreted as a real-world performance estimate. The
-    logistic regression AUC of 0.715 is more representative of what a baseline model achieves
-    on limited synthetic data. On real EHR data with thousands of patients, both the data quality
-    and predictive performance would improve substantially. The value of this project lies in the
-    architecture — FHIR extraction, cohort linkage, feature engineering, and clinical
-    communication — not the synthetic AUC number.
+**Reality check on the stats**:
+
+I built this using synthetic data from a public HAPI server, which is messy and small. That’s why you’ll see an XGBoost AUC of 0.996, in the real world, that’s actually too good to be true and just means the model overfit on a tiny dataset (165 rows). The Logistic Regression AUC of 0.715 is a much more honest look at how it handles the data.
+
+The point here is the architecture. It’s about proving we can link FHIR resources and automate clinical insights in a way that actually works with Finland's new health tech infrastructure.
+
     """)
-
 
 # ── INDIVIDUAL PATIENT LOOKUP ─────────────────────────────────────────────────
 def render_patient_lookup(df, df_patients):
