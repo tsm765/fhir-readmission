@@ -1,0 +1,63 @@
+condition_id,patient_id,encounter_id,diag_code,diag_display,diag_system,clinical_status
+105794714,pacientek2bhealt,105794706,13644009,Hipercolesterolemia,http://snomed.info/sct,active
+cond-sinusitis-2019,pacientek2bhealt,,unknown,Sinusitis aguda,unknown,resolved
+123836458,123836453,,195917001,asthma,http://snomed.info/sct,active
+123836459,123836453,,73211009,diabetes,http://snomed.info/sct,active
+123836460,123836453,,38341003,hypertension,http://snomed.info/sct,active
+123836461,123836453,,35489007,depression,http://snomed.info/sct,active
+123836462,123836453,,247389009,neuropathic pain,http://snomed.info/sct,active
+123836464,123836453,,69896004,rheumatoid arthritis,http://snomed.info/sct,active
+123836465,123836453,,69896004,rheumatoid arthritis,http://snomed.info/sct,active
+123836466,123836453,,235595009,GERD,http://snomed.info/sct,active
+123836468,123836453,,13644009,high cholesterol,http://snomed.info/sct,active
+123836469,123836453,,414941998,onychomycosis,http://snomed.info/sct,active
+123836470,123836453,,194818000,angina,http://snomed.info/sct,active
+131264012,pacientek2bhealt,,J45.20,a,http://hl7.org/fhir/sid/icd-10,recurrence
+131271215,131271200,131271212,38341003,Hypertension,http://snomed.info/sct,active
+131271366,131271362,,195917001,asthma,http://snomed.info/sct,active
+131271367,131271362,,73211009,diabetes,http://snomed.info/sct,active
+131271368,131271362,,38341003,hypertension,http://snomed.info/sct,active
+131271369,131271362,,35489007,depression,http://snomed.info/sct,active
+131271370,131271362,,247389009,neuropathic pain,http://snomed.info/sct,active
+131271371,131271362,,69896004,rheumatoid arthritis,http://snomed.info/sct,active
+131271372,131271362,,69896004,rheumatoid arthritis,http://snomed.info/sct,active
+131271373,131271362,,235595009,GERD,http://snomed.info/sct,active
+131271374,131271362,,13644009,high cholesterol,http://snomed.info/sct,active
+131271375,131271362,,414941998,onychomycosis,http://snomed.info/sct,active
+131271376,131271362,,194818000,angina,http://snomed.info/sct,active
+131272927,id-5678923,131272926,E11,Diabetes mellitus tipo 2,http://hl7.org/fhir/sid/icd-10,active
+131272928,id-5678923,131272926,I10X,HIPERTENSION ESENCIAL (PRIMARIA),http://hl7.org/fhir/sid/icd-10,active
+T-PAT-WITH-AGGREGATED-CONSENT-1,PAT-WITH-AGGREGATED-CONSENT,T-PAT-WITH-AGGREGATED-CONSENT-000000-EK,I50.13,Linksherzinsuffizienz: Mit Beschwerden bei leichter Belastung,http://fhir.de/CodeSystem/bfarm/icd-10-gm,active
+T-PAT-WITH-AGGREGATED-CONSENT-2,PAT-WITH-AGGREGATED-CONSENT,T-PAT-WITH-AGGREGATED-CONSENT-000000-EK,Q20.4,Doppeleinstromventrikel [Double inlet ventricle],http://fhir.de/CodeSystem/bfarm/icd-10-gm,active
+T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-1,TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER,T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-000000-EK,I50.13,Linksherzinsuffizienz: Mit Beschwerden bei leichter Belastung,http://fhir.de/CodeSystem/bfarm/icd-10-gm,active
+T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-2,TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER,T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-000000-EK,I48.0,"Vorhofflimmern, paroxysmal",http://fhir.de/CodeSystem/bfarm/icd-10-gm,active
+T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-3,TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER,T-TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER-IGNORED-000000-EK,I63.0,Hirninfarkt durch Thrombose zerebraler Arterien,http://fhir.de/CodeSystem/bfarm/icd-10-gm,active
+131276600,pacientek2bhealt,,D59.12,Cold autoimmune hemolytic anemia,http://hl7.org/fhir/sid/icd-10,recurrence
+105794700,pacientek2bhealt,,59621000,Hipertensión esencial,http://hl7.org/fhir/sid/icd-10,recurrence
+131281333,example-r4,131281328,22803001,Normal breathing,http://snomed.info/sct,resolved
+131281334,example-r4,131281327,16001004,Pain in ear,http://snomed.info/sct,resolved
+131281335,example-r4,131281328,64144002,Itchy skin eruption,http://snomed.info/sct,resolved
+131281336,example-r4,131281327,65363002,Otitis Media,http://snomed.info/sct,resolved
+condition-7034823,patient-7032819,,unknown,Test condition,unknown,unknown
+131283455,131283452,,I10,Hypertension,http://hl7.org/fhir/sid/icd-10-cm,active
+131283456,131283452,,I48.91,Atrial fibrillation,http://hl7.org/fhir/sid/icd-10-cm,active
+131283457,131283452,,I25.10,Coronary artery disease,http://hl7.org/fhir/sid/icd-10-cm,active
+131283458,131283452,,N18.3,Chronic kidney disease stage 3,http://hl7.org/fhir/sid/icd-10-cm,active
+131283459,131283452,,E78.5,Hyperlipidemia,http://hl7.org/fhir/sid/icd-10-cm,active
+131283460,131283452,,G45.9,TIA (2017),http://hl7.org/fhir/sid/icd-10-cm,active
+131283988,131277172,,59621000,Ipertensione essenziale,http://hl7.org/fhir/sid/icd-10,recurrence
+131284325,131284321,,unknown,Hypertension,unknown,active
+131284326,131284321,,unknown,Former smoker,unknown,active
+lalo1,lalo2,lalo0,unknown,Asthma,unknown,active
+frt3,frt2,lalo0,386661006,Cashew nuts,http://snomed.info/sct,active
+131285577,131284103,,370143000,"Major depressive disorder, recurrent",http://snomed.info/sct,active
+131285578,131284103,,197480006,Anxiety disorder,http://snomed.info/sct,active
+131285579,131284103,,193462001,Insomnia,http://snomed.info/sct,active
+131285580,131284103,,73211009,Diabetes mellitus type 2,http://snomed.info/sct,active
+131286275,131286295,131286279,60975-0,Resistenza Vascolare,http://loinc.org,inactive
+cond-001,90402797,,38341003,Hypertension,http://snomed.info/sct,active
+131286877,131286868,,38341003,Hypertension,http://snomed.info/sct,active
+131287691,131285755,,39065001,Burn of ear,http://snomed.info/sct,active
+131289241,testmartin,,44054006,Diabetes mellitus type 2,http://snomed.info/sct,active
+131289743,131269084,131269094,L08.9,"Local infection of the skin and subcutaneous tissue, unspecified",http://hl7.org/fhir/sid/icd-10-cm,active
+131294129,131286295,131294133,60975-0,Resistenza Vascolare,http://loinc.org,inactive

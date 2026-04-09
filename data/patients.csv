@@ -1,0 +1,77 @@
+patient_id,name,gender,birth_date,age,is_deceased
+123836453,Michael Kihn,male,1974-06-25,51.0,False
+131264031,FirstName FamilyName,unknown,,,False
+131264605,FirstName FamilyName,unknown,,,False
+131264703,FirstName FamilyName,unknown,,,False
+131264710,FirstName FamilyName,unknown,,,False
+131264717,FirstName FamilyName,unknown,,,False
+131264725,FirstName FamilyName,unknown,,,False
+131264732,FirstName FamilyName,unknown,,,False
+131264754,FirstName FamilyName,unknown,,,False
+131264761,FirstNome FamilyNome,male,1990-01-01,36.0,False
+131264773,FirstName FamilyName,unknown,,,False
+131264781,FirstName FamilyName,unknown,,,False
+131264788,FirstName FamilyName,unknown,,,False
+131264795,FirstName FamilyName,unknown,,,False
+131264802,FirstName FamilyName,unknown,,,False
+131264809,FirstName FamilyName,unknown,,,False
+131264816,FirstName FamilyName,unknown,,,False
+131264823,FirstName FamilyName,unknown,,,False
+131264831,FirstName FamilyName,unknown,,,False
+131264838,FirstName FamilyName,unknown,,,False
+131264845,FirstName FamilyName,unknown,,,False
+131269084,Tanz Chandler,male,1986-10-21,39.0,False
+131269124,阿嬤 林,female,1950-05-15,75.0,False
+131271200,Epic FHIR TestPatient,male,1990-01-15,36.0,False
+131271362,Howard Huang,male,2004-11-13,21.0,False
+131271448,Bob ChainTest,male,1990-05-15,35.0,False
+131274049,Sarah Nakitto,female,1992-06-17,33.0,False
+131275821,John Doe,male,2000-02-17,26.0,False
+131276922,Chart Demo,male,1980-01-01,46.0,False
+131276953,Chart Demo,male,1980-01-01,46.0,False
+131277172,Riccardo Nicosia,male,1974-07-14T00:00:00.000Z,51.0,False
+131277458,Rich Demo,male,1990-09-09,35.0,False
+131277507,Rich Demo,male,1985-05-05,40.0,False
+131277553,Rich Demo,female,1990-09-09,35.0,False
+131277606,Rich Demo,female,1975-01-01,51.0,False
+131277638,Rich Demo,female,1990-09-09,35.0,False
+131278185,Ana Lucia Fernandez,female,1980-06-10,45.0,False
+131280960,sherly1234 Karla,female,1980-01-02,46.0,False
+131281378,Patra Cleo,female,2026-02-20,0.0,False
+131281594,Jackson12 Percy,male,,,False
+131281701,Aisha Adong,female,2002-02-01,24.0,False
+131282145,Harold Whitaker,male,1957-08-03,68.0,False
+131283452,Unknown,male,1953-09-17,72.0,False
+131283534,Sheba Grace Sans,unknown,2002-06-05,23.0,False
+131284087,avneet Singh,male,2026-02-01,0.0,False
+131284103,Aisling AislingTest,unknown,1990-01-01,36.0,False
+131284128,João Silva,male,1985-03-12,41.0,False
+131284321,Unknown,male,1980-05-12,45.0,False
+131284433,Ali Khan,male,1995-08-15,30.0,False
+131285755,Cheese Cake Cake,male,1970-11-20,55.0,False
+131286295,Unknown,male,1960-06-19,65.0,False
+131286868,John Quincy Doe,male,1981-05-15,44.0,False
+90037801,Núñez-UPDATED Karlaa,female,1980-01-02,46.0,False
+90128869,NuÃ±ez Karla,female,1980-01-03,46.0,False
+90402797,NuÃ±ez Karla,female,1980-01-02,46.0,False
+PAT-WITH-AGGREGATED-CONSENT,Deceased ACRIBIS-PATIENT-WITH-BASE-FORM-AND-ACRIBIS-IN-ONE-CONSENT-RESSOURCE,female,1960-01-01,66.0,False
+Patient-2435881,Patient Test,unknown,,,False
+Patient-9582327,Obs-Patient Test,unknown,,,False
+T-123456789,Deceased Covid-Testpatient with artificial ventilation,female,1920-01-01,106.0,False
+T-123456790,Active Covid-Testpatient with an ECMO procedure,male,1950-01-01,76.0,False
+T-1234567911,Died Influenza-Testpatient with an ECMO procedure,male,1990-01-01,36.0,False
+T-876587658,Alive Current,male,1970-01-01,56.0,False
+T-ECMO-MULTIPLE-CODES-USAGE,Deceased Covid-Testpatient with ecmo ventilation that holds an ops and a snomed code,male,1950-01-01,76.0,False
+T-MULTIPLE-OBSERVATIONLAB-CODES,Deceased Covid-Testpatient with a positive lab observation that holds multiple code entries,male,1980-01-01,46.0,False
+T-NO-ICU-BUT-VENT,Deceased Covid-Testpatient with a positive lab observation and no icu stay but a ventilation procedure,male,1980-01-01,46.0,False
+T-OUTPATIENT,Outpatient Influenza-Testpatient,male,1933-01-01,93.0,False
+T-PRESTATIONARY,PRESTATIONARY Influenza-Testpatient,female,1966-01-01,60.0,False
+T-SHORT-STAY-SEMI-STATIONARY,Deceased Covid-Testpatient with a semi stationary short stay case,male,1990-01-01,36.0,False
+T-UNKNOWN-ENCOUNTER-STATUS,T-UNKNOWN-ENCOUNTER-STATUS Influenza-Testpatient,female,1969-01-01,57.0,False
+TEST-AGGREGATED-CONSENT-IGNORED-ENCOUNTER,Deceased ACRIBIS-PATIENT-WITH-BASE-FORM-AND-ACRIBIS-IN-ONE-CONSENT-RESSOURCE-AND-AN-IGNORED-ENCOUNTER,male,1980-01-01,46.0,False
+example-r4,Peter James Chalmers,male,1974-12-25,51.0,False
+id-5678923,Natalia Garcia,female,1993-04-15,33.0,False
+lalo2,Darcy Smith,female,1970-01-01,56.0,False
+pacientek2bhealt,John B. Smith,female,2009-04-12,16.0,False
+patient-7032819,Rene-Patient Test,unknown,,,False
+testmartin,Unknown,male,1990-01-01,36.0,False
